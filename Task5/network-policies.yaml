@@ -1,4 +1,3 @@
-# Применяется в namespace с четырьмя учебными Pod Nginx.
 apiVersion: networking.k8s.io/v1
 kind: NetworkPolicy
 metadata:
